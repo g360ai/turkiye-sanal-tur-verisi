@@ -10,7 +10,7 @@ repository-code: "https://github.com/g360ai/turkiye-sanal-tur-verisi"
 abstract: >-
   Türkiye genelinde 360 derece sanal turu çekilip Google Haritalar'da yayınlanmış
   1.457 işletmenin sektörel ve coğrafi dağılımını içeren açık veri seti.
-  2018'den bu yana G360 tarafından üretilen arşivden derlenmiştir.
+  2018'den bu yana G360 Sanal Tur tarafından üretilen arşivden derlenmiştir.
 keywords:
   - sanal tur
   - virtual tour
@@ -19,7 +19,7 @@ keywords:
   - Türkiye
   - open data
 authors:
-  - name: "G360"
+  - name: "G360 Sanal Tur"
     website: "https://g360.ai"
     city: "Ankara"
     country: TR

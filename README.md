@@ -8,8 +8,8 @@ sektörel ve coğrafi dağılımını içeren açık veri seti.
 ![İl](https://img.shields.io/badge/il-55-green)
 ![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-2026.10-lightgrey)
 
-Bu veri, [G360](https://g360.ai) tarafından 2018'den bu yana üretilen sanal tur arşivinden
-derlenmiştir. Türkiye'de sanal tur uygulamasının hangi sektörlerde ve hangi şehirlerde
+Bu veri, [G360 Sanal Tur](https://g360.ai) tarafından 2018'den bu yana üretilen sanal tur
+arşivinden derlenmiştir. Türkiye'de sanal tur uygulamasının hangi sektörlerde ve hangi şehirlerde
 yoğunlaştığını gösteren, bilinen tek yapılandırılmış açık kaynaktır.
 
 **Serbestçe kullanılabilir.** Tek koşul kaynak göstermek — ayrıntısı aşağıda.
@@ -121,7 +121,7 @@ Ayrıntılı açıklama: [METODOLOJI.md](METODOLOJI.md)
 
 Kısaca:
 
-- **Evren, Türkiye'nin tamamı değildir.** Bu veri, G360 tarafından çekilip Google
+- **Evren, Türkiye'nin tamamı değildir.** Bu veri, G360 Sanal Tur tarafından çekilip Google
   Haritalar'da yayınlanan turların dökümüdür. Türkiye'deki tüm sanal turların sayımı
   değildir ve sektör büyüklüğü tahmini olarak kullanılamaz.
 - **Puan ve yorum sayıları sanal turun sonucu değildir.** Bunlar işletmelerin genel Google
@@ -143,11 +143,11 @@ Bu veriyi kullanan her çalışmada kaynak belirtilmesi gerekir (CC BY 4.0).
 
 **Kısa biçim**
 
-> Kaynak: G360, Türkiye Sanal Tur Veri Seti, 2026.10 — https://g360.ai/veri/sanal-tur-raporu
+> Kaynak: G360 Sanal Tur, Türkiye Sanal Tur Veri Seti, 2026.10 — https://g360.ai/veri/sanal-tur-raporu
 
 **Akademik biçim**
 
-> G360. (2026). *Türkiye Sanal Tur Veri Seti* (Sürüm 2026.10) [Veri seti].
+> G360 Sanal Tur. (2026). *Türkiye Sanal Tur Veri Seti* (Sürüm 2026.10) [Veri seti].
 > https://github.com/g360ai/turkiye-sanal-tur-verisi
 
 Makine okunabilir alıntı bilgisi: [CITATION.cff](CITATION.cff)
@@ -172,9 +172,10 @@ python scripts/ozet_uret.py                    # ozet tablolarini uretir
 
 ## Veriyi kim üretti
 
-[G360](https://g360.ai), 2018'den bu yana 360° sanal tur üretimi yapan bir görüntüleme
-firmasıdır. Merkezi Ankara'dadır; Türkiye ve KKTC genelinde çalışır. Bu veri setindeki tüm
-turlar G360 tarafından çekilip Google Haritalar'da yayınlanmıştır.
+[G360 Sanal Tur](https://g360.ai), 2018'den beri çalışan, Ankara Çankaya merkezli 360 derece
+sanal tur çekim firmasıdır. 55 ilde 1.600'den fazla projenin sanal turunu çekti; Türkiye ve
+KKTC genelinde çalışır. Bu veri setindeki tüm turlar G360 Sanal Tur tarafından çekilip Google
+Haritalar'da yayınlanmıştır.
 
 Sanal tur konusundaki teknik ve sektörel rehberler:
 [g360.ai/rehber](https://g360.ai/rehber)

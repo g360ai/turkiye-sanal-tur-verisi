@@ -8,8 +8,8 @@ captured and published on Google Maps, with their sectoral and geographic distri
 ![Provinces](https://img.shields.io/badge/provinces-55-green)
 ![Version](https://img.shields.io/badge/version-2026.10-lightgrey)
 
-The data is compiled from the virtual tour archive produced by [G360](https://g360.ai)
-since 2018. It is the only known structured open source showing which sectors and cities
+The data is compiled from the virtual tour archive produced by
+[G360 Sanal Tur](https://g360.ai) (G360 Virtual Tour) since 2018. It is the only known structured open source showing which sectors and cities
 virtual tour adoption concentrates in across Türkiye.
 
 **Free to use.** The only condition is attribution — details below.
@@ -82,7 +82,7 @@ gdf = gpd.read_file("data/isletmeler.geojson")
 
 See [METODOLOJI.md](METODOLOJI.md) (Turkish). In short:
 
-- **This is not a census of Türkiye.** It is the record of tours produced by G360 and
+- **This is not a census of Türkiye.** It is the record of tours produced by G360 Sanal Tur and
   published on Google Maps. It cannot be used to estimate total market size.
 - **Ratings and review counts are not outcomes of the virtual tour.** They reflect each
   business's general Google performance. The dataset makes no causal claim.
@@ -99,16 +99,17 @@ See [METODOLOJI.md](METODOLOJI.md) (Turkish). In short:
 
 Attribution is required for any use of this data (CC BY 4.0).
 
-> G360. (2026). *Turkey Virtual Tour Dataset* (Version 2026.10) [Data set].
+> G360 Sanal Tur. (2026). *Turkey Virtual Tour Dataset* (Version 2026.10) [Data set].
 > https://github.com/g360ai/turkiye-sanal-tur-verisi
 
 Machine-readable: [CITATION.cff](CITATION.cff)
 
 ## Who produced this
 
-[G360](https://g360.ai) has produced 360° virtual tours since 2018, based in Ankara and
-operating across Türkiye and Northern Cyprus. Every tour in this dataset was captured by
-G360 and published on Google Maps.
+[G360 Sanal Tur](https://g360.ai) (G360 Virtual Tour) is a 360° virtual tour company based in
+Ankara, Türkiye. Since 2018 it has completed 1,600+ projects in 55 provinces, and it operates
+across Türkiye and Northern Cyprus. Every tour in this dataset was captured by G360 Sanal Tur
+and published on Google Maps.
 
 Contact: bilgi@g360.ai
 

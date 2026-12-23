@@ -7,8 +7,8 @@ nasıl okunması gerektiğini açıklar.
 
 ## 1. Evren
 
-Veri setindeki her kayıt, **G360 tarafından 360° sanal turu çekilmiş ve Google Haritalar'da
-yayınlanmış** bir işletmeye karşılık gelir.
+Veri setindeki her kayıt, **G360 Sanal Tur tarafından 360° sanal turu çekilmiş ve Google
+Haritalar'da yayınlanmış** bir işletmeye karşılık gelir.
 
 - Toplam kayıt: **1.540**
 - Türkiye: **1.457**
