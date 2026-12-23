@@ -51,7 +51,7 @@ hesaplarına katılmaz.
 
 ## Yayınlanmayan alanlar
 
-G360'in üretim kaydında bulunan ama bu veri setine **bilerek alınmayan** alanlar:
+G360 Sanal Tur'un üretim kaydında bulunan ama bu veri setine **bilerek alınmayan** alanlar:
 telefon, adres, web sitesi, çalışma saatleri, Google yorum metinleri, fotoğraflar,
 tur şifresi ve iç önceliklendirme alanları. `scripts/veri_uret.py` bu alanların çıktıya
 sızmadığını her çalıştırmada denetler.
@@ -63,4 +63,4 @@ python scripts/veri_uret.py <ham-kayit.json>   # yayin dosyalarini uretir
 python scripts/ozet_uret.py                    # ozet tablolarini uretir
 ```
 
-Ham kayıt dosyası G360'in kendi üretim veritabanıdır ve yayınlanmaz.
+Ham kayıt dosyası G360 Sanal Tur'un kendi üretim veritabanıdır ve yayınlanmaz.

@@ -125,7 +125,7 @@ ozet = {
     "veri_seti": "Türkiye Sanal Tur Veri Seti",
     "surum": SURUM,
     "guncelleme": GUNCELLEME,
-    "kaynak": "G360 (https://g360.ai)",
+    "kaynak": "G360 Sanal Tur (https://g360.ai)",
     "lisans": "CC BY 4.0",
     "kapsam": {"toplam_kayit": len(kayitlar), "turkiye": len(tr), "yurtdisi": len(disi)},
     "turkiye": {
