@@ -29,7 +29,7 @@ YAYIN_DISI = {
 CA_BOLGE = {"Alberta", "Saskatchewan"}
 
 # Onceki surumde olmayan sektor kodlari icin ad
-YENI_SEKTOR_AD = {"turistik": "Turistik Yer"}
+YENI_SEKTOR_AD = {"turistik": "Turistik Yer", "firin": "Fırın"}
 
 ALANLAR = [
     "id", "ad", "ulke", "il", "ilce", "sektor_kod", "sektor",

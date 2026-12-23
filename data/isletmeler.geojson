@@ -233,15 +233,15 @@
     "ulke": "TR",
     "il": "Adana",
     "ilce": "Sarıçam",
-    "sektor_kod": "kafe",
-    "sektor": "Kafe",
+    "sektor_kod": "firin",
+    "sektor": "Fırın",
     "google_puan": 3.9,
     "google_yorum_sayisi": 165,
     "google_cid": "13362421835298216030",
     "google_place_id": "ChIJWxQF03KTKBURXpjfr9zbcLk",
     "tur_url": "https://g360.ai/vr/adana-saricam-dogal-yesil-firin-pasta-saricam",
     "sektor_etiketleri": [
-     "kafe"
+     "firin"
     ],
     "sahne_sayisi": 36,
     "street_view_var": true,
@@ -730,15 +730,15 @@
     "ulke": "TR",
     "il": "Adana",
     "ilce": "Çukurova",
-    "sektor_kod": "kafe",
-    "sektor": "Kafe",
+    "sektor_kod": "firin",
+    "sektor": "Fırın",
     "google_puan": 4.5,
     "google_yorum_sayisi": 7606,
     "google_cid": "16008639096467483879",
     "google_place_id": "ChIJ3xRQBkCJKBUR5-xf2nAcKt4",
     "tur_url": "https://g360.ai/vr/adana_cukurova_dogal_yesil_firin_pasta",
     "sektor_etiketleri": [
-     "kafe"
+     "firin"
     ],
     "sahne_sayisi": 24,
     "street_view_var": true,
@@ -1133,15 +1133,15 @@
     "ulke": "TR",
     "il": "Adana",
     "ilce": "Seyhan",
-    "sektor_kod": "kafe",
-    "sektor": "Kafe",
+    "sektor_kod": "firin",
+    "sektor": "Fırın",
     "google_puan": 4.5,
     "google_yorum_sayisi": 3522,
     "google_cid": "12925002732094764628",
     "google_place_id": "ChIJHcC6R_EMg4oRVDZ2V4HVXrM",
     "tur_url": "https://g360.ai/vr/adana_seyhan_dogal_yesil_firin_pasta_gurselpasa",
     "sektor_etiketleri": [
-     "kafe"
+     "firin"
     ],
     "sahne_sayisi": 43,
     "street_view_var": true,
@@ -1380,7 +1380,7 @@
     "ad": "Aftat",
     "ulke": "TR",
     "il": "Afyonkarahisar",
-    "ilce": "Afyonkarahisar Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "market",
     "sektor": "Market",
     "google_puan": 4.7,
@@ -1411,7 +1411,7 @@
     "ad": "Kaptan Konakoğlu Dinlenme Tesisleri",
     "ulke": "TR",
     "il": "Afyonkarahisar",
-    "ilce": "Afyonkarahisar Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": 3.3,
@@ -1659,7 +1659,7 @@
     "ad": "Arabica Coffee House Aksaray",
     "ulke": "TR",
     "il": "Aksaray",
-    "ilce": "Aksaray Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 3.7,
@@ -1690,7 +1690,7 @@
     "ad": "Köfteci Tatar",
     "ulke": "TR",
     "il": "Aksaray",
-    "ilce": "Aksaray Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.5,
@@ -1721,7 +1721,7 @@
     "ad": "Kuzucular Park Hotel",
     "ulke": "TR",
     "il": "Aksaray",
-    "ilce": "Aksaray Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "otel",
     "sektor": "Otel",
     "google_puan": 4.0,
@@ -1752,7 +1752,7 @@
     "ad": "Oburro",
     "ulke": "TR",
     "il": "Aksaray",
-    "ilce": "Aksaray Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 3.8,
@@ -1783,7 +1783,7 @@
     "ad": "Tarihi Adana Saray kebapçısı",
     "ulke": "TR",
     "il": "Aksaray",
-    "ilce": "Aksaray Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.8,
@@ -4753,6 +4753,69 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     32.851059,
+     39.92143
+    ]
+   },
+   "properties": {
+    "id": "ankara-cankaya-simsek-aspava-izmir2-cad",
+    "ad": "Şimşek Aspava İZMİR2 CAD",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Çankaya",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.2,
+    "google_yorum_sayisi": 3530,
+    "google_cid": "12973455027502854762",
+    "google_place_id": "ChIJX4FCSABP0xQRajLQd5z4CrQ",
+    "tur_url": "https://g360.ai/vr/ankara-cankaya-simsek-aspava-izmir2-cad",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 10,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.859106,
+     39.919504
+    ]
+   },
+   "properties": {
+    "id": "ankara-cankaya-simsek-aspava-mithatpasa-sb",
+    "ad": "ŞİMŞEK ASPAVA MİTHATPAŞA şb.",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Çankaya",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.2,
+    "google_yorum_sayisi": 5555,
+    "google_cid": "969357828009020790",
+    "google_place_id": "ChIJhULVpqxP0xQRds24Bs_Zcw0",
+    "tur_url": "https://g360.ai/vr/ankara-cankaya-simsek-aspava-mithatpasa-sb",
+    "sektor_etiketleri": [
+     "restoran",
+     "aspava"
+    ],
+    "sahne_sayisi": 9,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      32.6547087,
      39.8767006
     ]
@@ -4784,6 +4847,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     32.6795889,
+     39.8695159
+    ]
+   },
+   "properties": {
+    "id": "ankara-cankaya-urfali-kebapci-bekir-carsaf-lahmacun",
+    "ad": "Urfalı Kebapçı Bekir & Çarşaf Lahmacun",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Çankaya",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.4,
+    "google_yorum_sayisi": 149,
+    "google_cid": "9434614784419192017",
+    "google_place_id": "ChIJgcXZ5tE50xQR0Vz04Sh87oI",
+    "tur_url": "https://g360.ai/vr/ankara-cankaya-urfali-kebapci-bekir-carsaf-lahmacun",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 4,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      32.6645383,
      39.8708676
     ]
@@ -4802,7 +4896,8 @@
     "google_place_id": "ChIJh2ftX8o_0xQRpULny5_vudA",
     "tur_url": "https://g360.ai/vr/ankara-cankaya-vamos-akademi",
     "sektor_etiketleri": [
-     "magaza"
+     "magaza",
+     "spor"
     ],
     "sahne_sayisi": 20,
     "street_view_var": true,
@@ -4962,6 +5057,37 @@
     "sahne_sayisi": 4,
     "street_view_var": true,
     "cekim_yili": null,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.6798254,
+     39.8694449
+    ]
+   },
+   "properties": {
+    "id": "ankara-cankaya-yekta-eczanesi",
+    "ad": "YEKTA ECZANESİ",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Çankaya",
+    "sektor_kod": "klinik",
+    "sektor": "Klinik",
+    "google_puan": 3.9,
+    "google_yorum_sayisi": 50,
+    "google_cid": "376212371013094487",
+    "google_place_id": "ChIJQSyPldM40xQRV8xXfiiTOAU",
+    "tur_url": "https://g360.ai/vr/ankara-cankaya-yekta-eczanesi",
+    "sektor_etiketleri": [
+     "klinik"
+    ],
+    "sahne_sayisi": 5,
+    "street_view_var": true,
+    "cekim_yili": 2026,
     "yayin_yili": 2026
    }
   },
@@ -5281,6 +5407,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     32.654195,
+     39.9257535
+    ]
+   },
+   "properties": {
+    "id": "ankara-etimesgut-coskun-kardesler-pide-kebap-salonu",
+    "ad": "Coşkun Kardeşler Pide Kebap Salonu",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Etimesgut",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.6,
+    "google_yorum_sayisi": 381,
+    "google_cid": "232804923556036334",
+    "google_place_id": "ChIJLd5-Hr850xQR7v6EMtgWOwM",
+    "tur_url": "https://g360.ai/vr/ankara-etimesgut-coskun-kardesler-pide-kebap-salonu",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 5,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      32.632716,
      39.950383
     ]
@@ -5397,6 +5554,37 @@
     "sahne_sayisi": 8,
     "street_view_var": true,
     "cekim_yili": null,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.71283460000001,
+     39.93683679999999
+    ]
+   },
+   "properties": {
+    "id": "ankara-etimesgut-gakgo-fuat-usta-sasmaz",
+    "ad": "Gakgo Fuat Usta Şaşmaz",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Etimesgut",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.6,
+    "google_yorum_sayisi": 840,
+    "google_cid": "17576214496020655129",
+    "google_place_id": "ChIJeWMvWLs30xQRGexhG_ZB6_M",
+    "tur_url": "https://g360.ai/vr/ankara-etimesgut-gakgo-fuat-usta-sasmaz",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 5,
+    "street_view_var": true,
+    "cekim_yili": 2026,
     "yayin_yili": 2026
    }
   },
@@ -5882,17 +6070,48 @@
     "ilce": "Etimesgut",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
-    "google_puan": 4.1,
-    "google_yorum_sayisi": 170,
+    "google_puan": 4.0,
+    "google_yorum_sayisi": 219,
     "google_cid": "14014219733915987960",
     "google_place_id": "ChIJt7W7z2E50xQR-O9U9JiCfMI",
     "tur_url": "https://g360.ai/vr/ankara-etimesgut-ozler-doner-baglica",
     "sektor_etiketleri": [
      "restoran"
     ],
-    "sahne_sayisi": 4,
+    "sahne_sayisi": 25,
     "street_view_var": true,
-    "cekim_yili": null,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.7155091,
+     39.9340699
+    ]
+   },
+   "properties": {
+    "id": "ankara-etimesgut-park-garaj",
+    "ad": "Park Garaj",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Etimesgut",
+    "sektor_kod": "otomotiv",
+    "sektor": "Otomotiv",
+    "google_puan": 4.7,
+    "google_yorum_sayisi": 421,
+    "google_cid": "11885249454540382925",
+    "google_place_id": "ChIJlbrj1P030xQRzeLIfGjj8KQ",
+    "tur_url": "https://g360.ai/vr/ankara-etimesgut-park-garaj",
+    "sektor_etiketleri": [
+     "otomotiv"
+    ],
+    "sahne_sayisi": 8,
+    "street_view_var": true,
+    "cekim_yili": 2026,
     "yayin_yili": 2026
    }
   },
@@ -5955,6 +6174,37 @@
     "sahne_sayisi": 2,
     "street_view_var": true,
     "cekim_yili": null,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.7154422,
+     39.9335961
+    ]
+   },
+   "properties": {
+    "id": "ankara-etimesgut-sandwich-garage-co",
+    "ad": "Sandwich Garage Co.",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Etimesgut",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.9,
+    "google_yorum_sayisi": 68,
+    "google_cid": "10849869907832122287",
+    "google_place_id": "ChIJiWmXQmA30xQRr6uIMzJ7kpY",
+    "tur_url": "https://g360.ai/vr/ankara-etimesgut-sandwich-garage-co",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 5,
+    "street_view_var": true,
+    "cekim_yili": 2026,
     "yayin_yili": 2026
    }
   },
@@ -6490,6 +6740,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     32.5708129,
+     39.96662389999999
+    ]
+   },
+   "properties": {
+    "id": "ankara-sincan-baskent-madeni-yag",
+    "ad": "Başkent Madeni Yağ",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Sincan",
+    "sektor_kod": "otomotiv",
+    "sektor": "Otomotiv",
+    "google_puan": 4.6,
+    "google_yorum_sayisi": 139,
+    "google_cid": "15799565774996658744",
+    "google_place_id": "ChIJzfrAKcU70xQROFoY2FxVQ9s",
+    "tur_url": "https://g360.ai/vr/ankara-sincan-baskent-madeni-yag",
+    "sektor_etiketleri": [
+     "otomotiv"
+    ],
+    "sahne_sayisi": 4,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      32.5634211,
      39.9573829
     ]
@@ -6544,6 +6825,68 @@
     "sahne_sayisi": 3,
     "street_view_var": true,
     "cekim_yili": null,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.5273211,
+     39.9998969
+    ]
+   },
+   "properties": {
+    "id": "ankara-sincan-flouria-coffee-bakery",
+    "ad": "Flouria Coffee & Bakery",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Sincan",
+    "sektor_kod": "kafe",
+    "sektor": "Kafe",
+    "google_puan": 4.7,
+    "google_yorum_sayisi": 102,
+    "google_cid": "12870057383025363358",
+    "google_place_id": "ChIJdYryTpAv0xQRnskeWgChm7I",
+    "tur_url": "https://g360.ai/vr/ankara-sincan-flouria-coffee-bakery",
+    "sektor_etiketleri": [
+     "kafe"
+    ],
+    "sahne_sayisi": 11,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.5874462,
+     39.9761763
+    ]
+   },
+   "properties": {
+    "id": "ankara-sincan-fuat-usta-sincan",
+    "ad": "Fuat Usta SİNCAN",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Sincan",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 3.9,
+    "google_yorum_sayisi": 118,
+    "google_cid": "9930644806234884699",
+    "google_place_id": "ChIJh-lt-6Qx0xQRW0o1Ita80Ik",
+    "tur_url": "https://g360.ai/vr/ankara-sincan-fuat-usta-sincan",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 10,
+    "street_view_var": true,
+    "cekim_yili": 2026,
     "yayin_yili": 2026
    }
   },
@@ -6862,6 +7205,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     32.5803271,
+     39.9536828
+    ]
+   },
+   "properties": {
+    "id": "ankara-sincan-tekno-gross-elektirik-santicltdsti",
+    "ad": "Tekno Gross Elektirik San.Tic.Ltd.şti",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Sincan",
+    "sektor_kod": "magaza",
+    "sektor": "Mağaza",
+    "google_puan": null,
+    "google_yorum_sayisi": 0,
+    "google_cid": "13534862261886013187",
+    "google_place_id": "ChIJ-0JD7qQ70xQRA0-OM4R91bs",
+    "tur_url": "https://g360.ai/vr/ankara-sincan-tekno-gross-elektirik-santicltdsti",
+    "sektor_etiketleri": [
+     "magaza"
+    ],
+    "sahne_sayisi": 5,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      32.562921,
      39.957153
     ]
@@ -6964,7 +7338,7 @@
     "ad": "Urga Mantı & Restoran",
     "ulke": "TR",
     "il": "Ankara",
-    "ilce": "Yenimahall",
+    "ilce": "Yenimahalle",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.6,
@@ -7100,6 +7474,37 @@
      "restoran"
     ],
     "sahne_sayisi": 49,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.6854248,
+     39.9783028
+    ]
+   },
+   "properties": {
+    "id": "ankara-yenimahalle-ateshan-et-doner",
+    "ad": "ATEŞHAN ET - DÖNER",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Yenimahalle",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.7,
+    "google_yorum_sayisi": 2376,
+    "google_cid": "6977253238587013955",
+    "google_place_id": "ChIJl5y12Uw30xQRQzvsedou1GA",
+    "tur_url": "https://g360.ai/vr/ankara-yenimahalle-ateshan-et-doner",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 13,
     "street_view_var": true,
     "cekim_yili": 2026,
     "yayin_yili": 2026
@@ -7441,6 +7846,37 @@
      "kafe"
     ],
     "sahne_sayisi": 5,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.7072848,
+     39.9820603
+    ]
+   },
+   "properties": {
+    "id": "ankara-yenimahalle-mazali-patisserie-doner",
+    "ad": "Mazâli Patisserie & Döner",
+    "ulke": "TR",
+    "il": "Ankara",
+    "ilce": "Yenimahalle",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.2,
+    "google_yorum_sayisi": 2531,
+    "google_cid": "15858370137584531270",
+    "google_place_id": "ChIJCz-65TM30xQRRndjb54_FNw",
+    "tur_url": "https://g360.ai/vr/ankara-yenimahalle-mazali-patisserie-doner",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 25,
     "street_view_var": true,
     "cekim_yili": 2026,
     "yayin_yili": 2026
@@ -8765,7 +9201,7 @@
     "ad": "Jimbaly Coffee Co",
     "ulke": "TR",
     "il": "Ankara",
-    "ilce": "Eryaman",
+    "ilce": "Etimesgut",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 4.8,
@@ -8796,7 +9232,7 @@
     "ad": "MEŞHUR ÖZDEMİR KOYUNCU ASPAVA ERYAMAN",
     "ulke": "TR",
     "il": "Ankara",
-    "ilce": "Eryaman",
+    "ilce": "Etimesgut",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.3,
@@ -12084,7 +12520,7 @@
     "ad": "Korelee Velux",
     "ulke": "TR",
     "il": "Ankara",
-    "ilce": "yenimahlle",
+    "ilce": "Yenimahalle",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.5,
@@ -14812,7 +15248,7 @@
     "ad": "Highway Outlet Avm",
     "ulke": "TR",
     "il": "Bolu",
-    "ilce": "Bolu Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": 4.3,
@@ -16456,7 +16892,7 @@
     "ad": "Eleia Hotel İznik",
     "ulke": "TR",
     "il": "Bursa",
-    "ilce": "İzni̇k",
+    "ilce": "İznik",
     "sektor_kod": "otel",
     "sektor": "Otel",
     "google_puan": 4.7,
@@ -16487,7 +16923,7 @@
     "ad": "Brew Mood Coffee & Tea",
     "ulke": "TR",
     "il": "Bursa",
-    "ilce": "İzni̇k",
+    "ilce": "İznik",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 4.0,
@@ -16518,7 +16954,7 @@
     "ad": "körükle döner",
     "ulke": "TR",
     "il": "Bursa",
-    "ilce": "Ni̇lüfer",
+    "ilce": "Nilüfer",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 5.0,
@@ -16549,7 +16985,7 @@
     "ad": "Güret Steakhouse Nilüfer",
     "ulke": "TR",
     "il": "Bursa",
-    "ilce": "Ni̇lüfer",
+    "ilce": "Nilüfer",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.7,
@@ -16580,7 +17016,7 @@
     "ad": "Nihat'ın Yeri Balık Restaurantı / İZNİK / Liman",
     "ulke": "TR",
     "il": "Bursa",
-    "ilce": "İzni̇k",
+    "ilce": "İznik",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.3,
@@ -16673,7 +17109,7 @@
     "ad": "ÇAMLIK ET MANGAL AKÇAABATLI KASAP MEHMET",
     "ulke": "TR",
     "il": "Bursa",
-    "ilce": "Ni̇lüfer",
+    "ilce": "Nilüfer",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.4,
@@ -16704,7 +17140,7 @@
     "ad": "Hotel Gold Majesty",
     "ulke": "TR",
     "il": "Bursa",
-    "ilce": "Ni̇lüfer",
+    "ilce": "Nilüfer",
     "sektor_kod": "otel",
     "sektor": "Otel",
     "google_puan": 4.3,
@@ -16735,7 +17171,7 @@
     "ad": "Coffy Çanakkale Kordon",
     "ulke": "TR",
     "il": "Çanakkale",
-    "ilce": "Çanakkale Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 4.0,
@@ -16766,7 +17202,7 @@
     "ad": "ALFEMO ÇANAKKALE",
     "ulke": "TR",
     "il": "Çanakkale",
-    "ilce": "Armutlu",
+    "ilce": "Merkez",
     "sektor_kod": "mobilya",
     "sektor": "Mobilya Mağazası",
     "google_puan": 4.9,
@@ -16859,7 +17295,7 @@
     "ad": "Weltew Home Çanakkale",
     "ulke": "TR",
     "il": "Çanakkale",
-    "ilce": "Kepez",
+    "ilce": "Merkez",
     "sektor_kod": "mobilya",
     "sektor": "Mobilya Mağazası",
     "google_puan": 5.0,
@@ -17253,6 +17689,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     34.9661353,
+     40.5478037
+    ]
+   },
+   "properties": {
+    "id": "corum-merkez-ozdoganlar-resital-dugun-salonu",
+    "ad": "Özdoğanlar Resital Düğün Salonu",
+    "ulke": "TR",
+    "il": "Çorum",
+    "ilce": "Merkez",
+    "sektor_kod": "magaza",
+    "sektor": "Mağaza",
+    "google_puan": 3.5,
+    "google_yorum_sayisi": 31,
+    "google_cid": "13704756465903192137",
+    "google_place_id": "ChIJnUSDg5Qqh0ARSchlE2UTMb4",
+    "tur_url": "https://g360.ai/vr/corum-merkez-ozdoganlar-resital-dugun-salonu",
+    "sektor_etiketleri": [
+     "magaza"
+    ],
+    "sahne_sayisi": 6,
+    "street_view_var": true,
+    "cekim_yili": null,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      34.9613254,
      40.565499
     ]
@@ -17370,37 +17837,6 @@
     "street_view_var": true,
     "cekim_yili": 2026,
     "yayin_yili": null
-   }
-  },
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     34.9661353,
-     40.5478037
-    ]
-   },
-   "properties": {
-    "id": "corum_merkez",
-    "ad": ".",
-    "ulke": "TR",
-    "il": "Çorum",
-    "ilce": "Merkez",
-    "sektor_kod": "magaza",
-    "sektor": "Mağaza",
-    "google_puan": 3.5,
-    "google_yorum_sayisi": 31,
-    "google_cid": "13704756465903192137",
-    "google_place_id": "ChIJnUSDg5Qqh0ARSchlE2UTMb4",
-    "tur_url": "https://g360.ai/vr/corum_merkez",
-    "sektor_etiketleri": [
-     "magaza"
-    ],
-    "sahne_sayisi": 6,
-    "street_view_var": true,
-    "cekim_yili": null,
-    "yayin_yili": 2026
    }
   },
   {
@@ -18068,7 +18504,7 @@
     "ad": "Konakoğlu Hukuk Bürosu",
     "ulke": "TR",
     "il": "Denizli",
-    "ilce": "Merkez",
+    "ilce": "Merkezefendi",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": null,
@@ -18099,7 +18535,7 @@
     "ad": "Özel Sefa Dalbudak Ağız ve Diş Sağlığı Merkezi - Diş Hekimi",
     "ulke": "TR",
     "il": "Denizli",
-    "ilce": "Merkez",
+    "ilce": "Merkezefendi",
     "sektor_kod": "klinik",
     "sektor": "Klinik",
     "google_puan": 4.4,
@@ -18223,7 +18659,7 @@
     "ad": "Holly Stone Denizli",
     "ulke": "TR",
     "il": "Denizli",
-    "ilce": "Merkez",
+    "ilce": "Pamukkale",
     "sektor_kod": "pub",
     "sektor": "Pub ve Bar",
     "google_puan": 4.0,
@@ -20362,7 +20798,7 @@
     "ad": "BEKO - BALKAN ELEKTRONİK",
     "ulke": "TR",
     "il": "Edirne",
-    "ilce": "Edirne Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "beyazesya",
     "sektor": "Beyaz Eşya",
     "google_puan": 4.0,
@@ -20579,7 +21015,7 @@
     "ad": "Meşhur Gülcemal Aspava",
     "ulke": "TR",
     "il": "Elazığ",
-    "ilce": "Elazığ Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "aspava",
     "sektor": "Aspava",
     "google_puan": 3.8,
@@ -20920,7 +21356,7 @@
     "ad": "COŞKUN GÜVEÇ DÜNYASI",
     "ulke": "TR",
     "il": "Erzurum",
-    "ilce": "Merkez",
+    "ilce": "Yakutiye",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.3,
@@ -21292,7 +21728,7 @@
     "ad": "Eskişehir",
     "ulke": "TR",
     "il": "Eskişehir",
-    "ilce": "Merkez",
+    "ilce": "Odunpazarı",
     "sektor_kod": "turistik",
     "sektor": "Turistik Yer",
     "google_puan": null,
@@ -23897,15 +24333,15 @@
     "ulke": "TR",
     "il": "Gaziantep",
     "ilce": "Şehitkamil",
-    "sektor_kod": "klinik",
-    "sektor": "Klinik",
+    "sektor_kod": "spor",
+    "sektor": "Spor Salonu",
     "google_puan": 5.0,
     "google_yorum_sayisi": 3,
     "google_cid": "2754393567675142631",
     "google_place_id": "ChIJ-_D0-KzhMRUR59HlPFuSOSY",
     "tur_url": "https://g360.ai/vr/gaziantep-sehitkamil-f3-sports-saglikli-yasam-merkezi",
     "sektor_etiketleri": [
-     "klinik"
+     "spor"
     ],
     "sahne_sayisi": 2,
     "street_view_var": true,
@@ -25778,6 +26214,68 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     29.2972294,
+     40.9308172
+    ]
+   },
+   "properties": {
+    "id": "istanbul-pendik-kanatci-chef-yakup-ilhan",
+    "ad": "Kanatçı Chef Yakup İlhan",
+    "ulke": "TR",
+    "il": "İstanbul",
+    "ilce": "Pendik",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.8,
+    "google_yorum_sayisi": 260,
+    "google_cid": "16831722154940299676",
+    "google_place_id": "ChIJ8VGgWS_byhQRnPlJIx9Kluk",
+    "tur_url": "https://g360.ai/vr/istanbul-pendik-kanatci-chef-yakup-ilhan",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 4,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2803878,
+     40.8565773
+    ]
+   },
+   "properties": {
+    "id": "istanbul-pendik-the-port-guzelyali-otel",
+    "ad": "The Port Güzelyalı Otel",
+    "ulke": "TR",
+    "il": "İstanbul",
+    "ilce": "Pendik",
+    "sektor_kod": "otel",
+    "sektor": "Otel",
+    "google_puan": 4.6,
+    "google_yorum_sayisi": 286,
+    "google_cid": "16362046552692738862",
+    "google_place_id": "ChIJd2lMr0zdyhQRLsunW6aqEeM",
+    "tur_url": "https://g360.ai/vr/istanbul-pendik-the-port-guzelyali-otel",
+    "sektor_etiketleri": [
+     "otel"
+    ],
+    "sahne_sayisi": 30,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      29.2386219,
      40.9721777
     ]
@@ -26698,6 +27196,68 @@
      "giyim"
     ],
     "sahne_sayisi": 16,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.177138,
+     41.0035502
+    ]
+   },
+   "properties": {
+    "id": "istanbul-umraniye-kampus-kres",
+    "ad": "Kampüs Kreş",
+    "ulke": "TR",
+    "il": "İstanbul",
+    "ilce": "Ümraniye",
+    "sektor_kod": "egitim",
+    "sektor": "Eğitim Kurumu",
+    "google_puan": 4.3,
+    "google_yorum_sayisi": 169,
+    "google_cid": "5848783192172904622",
+    "google_place_id": "ChIJjbWKezzPyhQRrsC9OVMNK1E",
+    "tur_url": "https://g360.ai/vr/istanbul-umraniye-kampus-kres",
+    "sektor_etiketleri": [
+     "egitim"
+    ],
+    "sahne_sayisi": 64,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.176575,
+     40.9957752
+    ]
+   },
+   "properties": {
+    "id": "istanbul-umraniye-ozel-dudullu-osb-ilkokulu",
+    "ad": "Özel Dudullu Osb İlkokulu",
+    "ulke": "TR",
+    "il": "İstanbul",
+    "ilce": "Ümraniye",
+    "sektor_kod": "egitim",
+    "sektor": "Eğitim Kurumu",
+    "google_puan": 4.6,
+    "google_yorum_sayisi": 11,
+    "google_cid": "15288132469922630395",
+    "google_place_id": "ChIJqWhSUATPyhQR-4raPHtbKtQ",
+    "tur_url": "https://g360.ai/vr/istanbul-umraniye-ozel-dudullu-osb-ilkokulu",
+    "sektor_etiketleri": [
+     "egitim"
+    ],
+    "sahne_sayisi": 72,
     "street_view_var": true,
     "cekim_yili": 2026,
     "yayin_yili": 2026
@@ -29880,15 +30440,15 @@
     "ulke": "TR",
     "il": "İzmir",
     "ilce": "Konak",
-    "sektor_kod": "magaza",
-    "sektor": "Mağaza",
+    "sektor_kod": "egitim",
+    "sektor": "Eğitim Kurumu",
     "google_puan": 5.0,
     "google_yorum_sayisi": 620,
     "google_cid": "7182637946494289580",
     "google_place_id": "ChIJr06WePvYuxQRrIYINyjbrWM",
     "tur_url": "https://g360.ai/vr/izmir_konak_sarizeybek_ozel_guvenlik_egitimi_merkezi_izmir",
     "sektor_etiketleri": [
-     "magaza"
+     "egitim"
     ],
     "sahne_sayisi": 13,
     "street_view_var": true,
@@ -30221,15 +30781,15 @@
     "ulke": "TR",
     "il": "Kayseri",
     "ilce": "Kocasinan",
-    "sektor_kod": "klinik",
-    "sektor": "Klinik",
+    "sektor_kod": "diger",
+    "sektor": "Diğer",
     "google_puan": 5.0,
     "google_yorum_sayisi": 109,
     "google_cid": "7809801588060897412",
     "google_place_id": "ChIJ5fg0OjcTKxURhMCmjir9YWw",
     "tur_url": "https://g360.ai/vr/kayseri_kocasinan_bugra_coskun_isitme_cihazlari",
     "sektor_etiketleri": [
-     "klinik"
+     "diger"
     ],
     "sahne_sayisi": 3,
     "street_view_var": true,
@@ -32033,6 +32593,223 @@
     "street_view_var": true,
     "cekim_yili": 2025,
     "yayin_yili": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.416336,
+     40.8288993
+    ]
+   },
+   "properties": {
+    "id": "kocaeli-cayirova-beyaz-sandal-balikcisi",
+    "ad": "BEYAZ SANDAL BALIKÇISI",
+    "ulke": "TR",
+    "il": "Kocaeli",
+    "ilce": "Çayırova",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.4,
+    "google_yorum_sayisi": 1043,
+    "google_cid": "17995459762126416365",
+    "google_place_id": "ChIJ1cMsL3whyxQR7WlhQ0-3vPk",
+    "tur_url": "https://g360.ai/vr/kocaeli-cayirova-beyaz-sandal-balikcisi",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 5,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.4023883,
+     40.7711426
+    ]
+   },
+   "properties": {
+    "id": "kocaeli-darica-kanatci-nizam",
+    "ad": "Kanatçı nizam",
+    "ulke": "TR",
+    "il": "Kocaeli",
+    "ilce": "Darıca",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.1,
+    "google_yorum_sayisi": 361,
+    "google_cid": "5075006714614249340",
+    "google_place_id": "ChIJPSo5VTTfyhQRfPdN6bcLbkY",
+    "tur_url": "https://g360.ai/vr/kocaeli-darica-kanatci-nizam",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 8,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.3970336,
+     40.7683438
+    ]
+   },
+   "properties": {
+    "id": "kocaeli-darica-kanatci-oktem",
+    "ad": "Kanatçı Öktem",
+    "ulke": "TR",
+    "il": "Kocaeli",
+    "ilce": "Darıca",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.2,
+    "google_yorum_sayisi": 513,
+    "google_cid": "206948532779025280",
+    "google_place_id": "ChIJqUUXN-DfyhQRgAMVF5g63wI",
+    "tur_url": "https://g360.ai/vr/kocaeli-darica-kanatci-oktem",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 8,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.4405247,
+     40.7981605
+    ]
+   },
+   "properties": {
+    "id": "kocaeli-gebze-danaci-doner-ve-corba",
+    "ad": "Danacı Döner Ve Çorba",
+    "ulke": "TR",
+    "il": "Kocaeli",
+    "ilce": "Gebze",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 3.4,
+    "google_yorum_sayisi": 472,
+    "google_cid": "16174216401435702696",
+    "google_place_id": "ChIJRaawKbghyxQRqDXfVx9cduA",
+    "tur_url": "https://g360.ai/vr/kocaeli-gebze-danaci-doner-ve-corba",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 7,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.4304738,
+     40.7994608
+    ]
+   },
+   "properties": {
+    "id": "kocaeli-gebze-meydan-et-lokantasi-izgara-kebap",
+    "ad": "Meydan Et Lokantası Izgara & Kebap",
+    "ulke": "TR",
+    "il": "Kocaeli",
+    "ilce": "Gebze",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.8,
+    "google_yorum_sayisi": 51,
+    "google_cid": "14984131840546494221",
+    "google_place_id": "ChIJu8hi-34hyxQRDddkB4VU8s8",
+    "tur_url": "https://g360.ai/vr/kocaeli-gebze-meydan-et-lokantasi-izgara-kebap",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 7,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.4392648,
+     40.79737350000001
+    ]
+   },
+   "properties": {
+    "id": "kocaeli-gebze-ramada-encore-by-wyndham-gebze",
+    "ad": "Ramada Encore by Wyndham Gebze",
+    "ulke": "TR",
+    "il": "Kocaeli",
+    "ilce": "Gebze",
+    "sektor_kod": "otel",
+    "sektor": "Otel",
+    "google_puan": 4.1,
+    "google_yorum_sayisi": 760,
+    "google_cid": "15237300076533957685",
+    "google_place_id": "ChIJQRLbnYwgyxQRNcTWXbDDddM",
+    "tur_url": "https://g360.ai/vr/kocaeli-gebze-ramada-encore-by-wyndham-gebze",
+    "sektor_etiketleri": [
+     "otel"
+    ],
+    "sahne_sayisi": 28,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.4405518,
+     40.7981798
+    ]
+   },
+   "properties": {
+    "id": "kocaeli-gebze-volens-otel",
+    "ad": "Volens Otel",
+    "ulke": "TR",
+    "il": "Kocaeli",
+    "ilce": "Gebze",
+    "sektor_kod": "otel",
+    "sektor": "Otel",
+    "google_puan": 3.5,
+    "google_yorum_sayisi": 49,
+    "google_cid": "10911309724245323518",
+    "google_place_id": "ChIJ-458XGshyxQR_m7oM2LCbJc",
+    "tur_url": "https://g360.ai/vr/kocaeli-gebze-volens-otel",
+    "sektor_etiketleri": [
+     "otel"
+    ],
+    "sahne_sayisi": 9,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
    }
   },
   {
@@ -34656,7 +35433,7 @@
     "ad": "Ercanlar Kırtasiye",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "kirtasiye",
     "sektor": "Kırtasiye",
     "google_puan": 4.2,
@@ -34687,7 +35464,7 @@
     "ad": "Menteşe Kütüphanesi | Muğla Sıtkı Koçman Üniversitesi",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "egitim",
     "sektor": "Eğitim Kurumu",
     "google_puan": 4.0,
@@ -34718,7 +35495,7 @@
     "ad": "Mühendislik Fakültesi | Muğla Sıtkı Koçman Üniversitesi",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "egitim",
     "sektor": "Eğitim Kurumu",
     "google_puan": 4.5,
@@ -34749,7 +35526,7 @@
     "ad": "Sıtkı Koçman Üniversitesi Mimarlık Fakültesi",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "egitim",
     "sektor": "Eğitim Kurumu",
     "google_puan": 3.6,
@@ -34780,7 +35557,7 @@
     "ad": "Yabancı Diller Yüksekokulu | Muğla Sıtkı Koçman Üniversitesi",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "egitim",
     "sektor": "Eğitim Kurumu",
     "google_puan": 3.9,
@@ -36919,7 +37696,7 @@
     "ad": "Araştırma Laboratuvarları Araştırma ve Uygulama Merkezi (ALM)",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "egitim",
     "sektor": "Eğitim Kurumu",
     "google_puan": 4.6,
@@ -36950,7 +37727,7 @@
     "ad": "barbar",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "pub",
     "sektor": "Pub ve Bar",
     "google_puan": 4.4,
@@ -36981,7 +37758,7 @@
     "ad": "BAŞAK TİCARET VARTA & CONTINENTAL YOKOHAMA GÜNEY EGE BÖLGE DİSTRİBÜTÖRÜ",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "otomotiv",
     "sektor": "Otomotiv",
     "google_puan": 4.0,
@@ -37012,7 +37789,7 @@
     "ad": "Baykuş Cafe",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 4.4,
@@ -37043,7 +37820,7 @@
     "ad": "Bayramefendi Osmanlı Kahvecisi",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 4.3,
@@ -37074,7 +37851,7 @@
     "ad": "Cici Tantuni",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.2,
@@ -37105,7 +37882,7 @@
     "ad": "Ender Ticaret",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": 5.0,
@@ -37136,7 +37913,7 @@
     "ad": "Hotel Yalçın",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "otel",
     "sektor": "Otel",
     "google_puan": 4.3,
@@ -37167,7 +37944,7 @@
     "ad": "KÖTEKLİ İNTERNET KAFE / Kampüs Game Arena E-Spor Center",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": 4.6,
@@ -37198,7 +37975,7 @@
     "ad": "Muğla İskender Evi",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.0,
@@ -37229,7 +38006,7 @@
     "ad": "Muğla Merkez Sostat Döner",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 3.1,
@@ -37260,7 +38037,7 @@
     "ad": "Oto Market",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "otomotiv",
     "sektor": "Otomotiv",
     "google_puan": 4.7,
@@ -37291,7 +38068,7 @@
     "ad": "Oto Muğla Bmw Özel Servisi",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "otomotiv",
     "sektor": "Otomotiv",
     "google_puan": 4.4,
@@ -37322,7 +38099,7 @@
     "ad": "Sudenaz Spot & Nakliyat",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "mobilya",
     "sektor": "Mobilya Mağazası",
     "google_puan": 3.9,
@@ -37353,7 +38130,7 @@
     "ad": "Tanrıverdi Küp3 _Çorba Dünyası_ Döner & Kebab",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.0,
@@ -37384,7 +38161,7 @@
     "ad": "Uğur Ticaret",
     "ulke": "TR",
     "il": "Muğla",
-    "ilce": "Merkez",
+    "ilce": "Menteşe",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": 5.0,
@@ -38150,6 +38927,37 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     34.7195039,
+     38.6205069
+    ]
+   },
+   "properties": {
+    "id": "nevsehir-merkez-tarihi-kebapci-mustafa-usta",
+    "ad": "Tarihi Kebapçı Mustafa Usta",
+    "ulke": "TR",
+    "il": "Nevşehir",
+    "ilce": "Merkez",
+    "sektor_kod": "restoran",
+    "sektor": "Restoran",
+    "google_puan": 4.6,
+    "google_yorum_sayisi": 887,
+    "google_cid": "10965061154292631258",
+    "google_place_id": "ChIJOeSTHpVvKhUR2gYMQga5K5g",
+    "tur_url": "https://g360.ai/vr/nevsehir-merkez-tarihi-kebapci-mustafa-usta",
+    "sektor_etiketleri": [
+     "restoran"
+    ],
+    "sahne_sayisi": 9,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      34.9114408,
      38.6306313
     ]
@@ -38174,6 +38982,37 @@
     "street_view_var": true,
     "cekim_yili": 2025,
     "yayin_yili": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.9053122,
+     38.6269846
+    ]
+   },
+   "properties": {
+    "id": "nevsehir-urgup-masal-cave-pansiyon",
+    "ad": "Masal Cave pansiyon",
+    "ulke": "TR",
+    "il": "Nevşehir",
+    "ilce": "Ürgüp",
+    "sektor_kod": "otel",
+    "sektor": "Otel",
+    "google_puan": 5.0,
+    "google_yorum_sayisi": 200,
+    "google_cid": "10626935375288069733",
+    "google_place_id": "ChIJrSKHRyhdKhURZe4Tf2t1epM",
+    "tur_url": "https://g360.ai/vr/nevsehir-urgup-masal-cave-pansiyon",
+    "sektor_etiketleri": [
+     "otel"
+    ],
+    "sahne_sayisi": 39,
+    "street_view_var": true,
+    "cekim_yili": 2026,
+    "yayin_yili": 2026
    }
   },
   {
@@ -38562,7 +39401,7 @@
     "ad": "Adanalı İsmail Gültekin Usta",
     "ulke": "TR",
     "il": "Niğde",
-    "ilce": "Niğde Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.4,
@@ -38593,7 +39432,7 @@
     "ad": "Gloria Jean's Coffees",
     "ulke": "TR",
     "il": "Niğde",
-    "ilce": "Niğde Merkez",
+    "ilce": "Merkez",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 4.4,
@@ -38872,7 +39711,7 @@
     "ad": "AKTUĞ ELEGANCE OTEL ORDU",
     "ulke": "TR",
     "il": "Ordu",
-    "ilce": "Merkez",
+    "ilce": "Altınordu",
     "sektor_kod": "otel",
     "sektor": "Otel",
     "google_puan": 4.0,
@@ -38903,7 +39742,7 @@
     "ad": "Ordu Altınordu Konfor Yatak",
     "ulke": "TR",
     "il": "Ordu",
-    "ilce": "Merkez",
+    "ilce": "Altınordu",
     "sektor_kod": "mobilya",
     "sektor": "Mobilya Mağazası",
     "google_puan": 5.0,
@@ -38934,7 +39773,7 @@
     "ad": "Petrichor Cafe",
     "ulke": "TR",
     "il": "Ordu",
-    "ilce": "Merkez",
+    "ilce": "Altınordu",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 3.3,
@@ -41849,7 +42688,7 @@
     "ad": "Ayna Vip Güzellik ve Kuaför Salonu",
     "ulke": "TR",
     "il": "Sivas",
-    "ilce": "MERKEZ",
+    "ilce": "Merkez",
     "sektor_kod": "guzellik",
     "sektor": "Güzellik Salonu",
     "google_puan": 4.5,
@@ -41973,7 +42812,7 @@
     "ad": "COSMOS PLAYSTATİON GAME CAFE SİVAS",
     "ulke": "TR",
     "il": "Sivas",
-    "ilce": "merkez",
+    "ilce": "Merkez",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": 4.8,
@@ -42066,7 +42905,7 @@
     "ad": "Joseph Cafe & Nargile Sivas",
     "ulke": "TR",
     "il": "Sivas",
-    "ilce": "MERKEZ",
+    "ilce": "Merkez",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 3.7,
@@ -42097,7 +42936,7 @@
     "ad": "Mackbear Coffee Co. Sivas",
     "ulke": "TR",
     "il": "Sivas",
-    "ilce": "MERKEZ",
+    "ilce": "Merkez",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 4.4,
@@ -42159,7 +42998,7 @@
     "ad": "OLİMPİK CİMNASTİK SPOR KULÜBÜ",
     "ulke": "TR",
     "il": "Sivas",
-    "ilce": "MERKEZ",
+    "ilce": "Merkez",
     "sektor_kod": "spor",
     "sektor": "Spor Salonu",
     "google_puan": 4.9,
@@ -42252,7 +43091,7 @@
     "ad": "Sultana Künefe Katmer",
     "ulke": "TR",
     "il": "Sivas",
-    "ilce": "merkez",
+    "ilce": "Merkez",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.0,
@@ -43646,8 +44485,8 @@
     "id": "tekirdag-kirklareli-merkez-anteplizade-kunefe-kirklareli",
     "ad": "Anteplizade Künefe Kırklareli",
     "ulke": "TR",
-    "il": "Tekirdağ",
-    "ilce": "Kırklareli Merkez",
+    "il": "Kırklareli",
+    "ilce": "Merkez",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.1,
@@ -43678,7 +44517,7 @@
     "ad": "Çetinler Ticaret",
     "ulke": "TR",
     "il": "Tekirdağ",
-    "ilce": "Merkez",
+    "ilce": "Süleymanpaşa",
     "sektor_kod": "mobilya",
     "sektor": "Mobilya Mağazası",
     "google_puan": 2.6,
@@ -44329,7 +45168,7 @@
     "ad": "Date Tekirdağ",
     "ulke": "TR",
     "il": "Tekirdağ",
-    "ilce": "Merkez",
+    "ilce": "Süleymanpaşa",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.2,
@@ -44360,7 +45199,7 @@
     "ad": "Özden Usta Et & Balık Restaurant",
     "ulke": "TR",
     "il": "Tekirdağ",
-    "ilce": "Merkez",
+    "ilce": "Süleymanpaşa",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.4,
@@ -46101,7 +46940,7 @@
     "ad": "Aksular Hotel & Restaurant",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "otel",
     "sektor": "Otel",
     "google_puan": 4.1,
@@ -46132,7 +46971,7 @@
     "ad": "Ant Kırtasiye",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "kirtasiye",
     "sektor": "Kırtasiye",
     "google_puan": 3.9,
@@ -46163,7 +47002,7 @@
     "ad": "Ant Kitap Kırtasiye Oyuncak",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "kirtasiye",
     "sektor": "Kırtasiye",
     "google_puan": 4.8,
@@ -46194,7 +47033,7 @@
     "ad": "Chef Edward's",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.2,
@@ -46225,7 +47064,7 @@
     "ad": "COFFEE SHOP COMPANY TRABZON",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "kafe",
     "sektor": "Kafe",
     "google_puan": 3.7,
@@ -46256,7 +47095,7 @@
     "ad": "Ebru Kochan Home",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "mobilya",
     "sektor": "Mobilya Mağazası",
     "google_puan": 5.0,
@@ -46287,7 +47126,7 @@
     "ad": "İstanbul Kır Pidesi",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 3.2,
@@ -46318,7 +47157,7 @@
     "ad": "KTM",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "magaza",
     "sektor": "Mağaza",
     "google_puan": 3.4,
@@ -46349,7 +47188,7 @@
     "ad": "Olympia Sports Center",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Merkez",
+    "ilce": "Ortahisar",
     "sektor_kod": "spor",
     "sektor": "Spor Salonu",
     "google_puan": 4.9,
@@ -47031,7 +47870,7 @@
     "ad": "Burhan Usta Köfte Balık",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Söğütlü",
+    "ilce": "Akçaabat",
     "sektor_kod": "restoran",
     "sektor": "Restoran",
     "google_puan": 4.5,
@@ -47062,7 +47901,7 @@
     "ad": "Favorite Hotel",
     "ulke": "TR",
     "il": "Trabzon",
-    "ilce": "Söğütlü",
+    "ilce": "Akçaabat",
     "sektor_kod": "otel",
     "sektor": "Otel",
     "google_puan": 4.0,

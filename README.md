@@ -1,12 +1,12 @@
 # Türkiye Sanal Tur Veri Seti
 
-Türkiye genelinde 360° sanal turu çekilip Google Haritalar'da yayınlanmış **1.457 işletmenin**
+Türkiye genelinde 360° sanal turu çekilip Google Haritalar'da yayınlanmış **1.484 işletmenin**
 sektörel ve coğrafi dağılımını içeren açık veri seti.
 
 [![Lisans: CC BY 4.0](https://img.shields.io/badge/Lisans-CC%20BY%204.0-blue.svg)](LICENSE)
-![Kayıt](https://img.shields.io/badge/kay%C4%B1t-1.457-green)
+![Kayıt](https://img.shields.io/badge/kay%C4%B1t-1.484-green)
 ![İl](https://img.shields.io/badge/il-55-green)
-![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-2026.10-lightgrey)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-2026.12-lightgrey)
 
 Bu veri, [G360 Sanal Tur](https://g360.ai) tarafından 2018'den bu yana üretilen sanal tur
 arşivinden derlenmiştir. Türkiye'de sanal tur uygulamasının hangi sektörlerde ve hangi şehirlerde
@@ -20,17 +20,17 @@ yoğunlaştığını gösteren, bilinen tek yapılandırılmış açık kaynakt�
 
 | | |
 |---|---|
-| İşletme (Türkiye) | **1.457** |
+| İşletme (Türkiye) | **1.484** |
 | İl | **55** |
-| İlçe | **199** |
-| Sektör | **25** |
-| Toplam tur sahnesi | **11.618** |
-| Google Street View'da yayınlı | **1.449** |
+| İlçe | **180** |
+| Sektör | **26** |
+| Toplam tur sahnesi | **12.048** |
+| Google Street View'da yayınlı | **1.476** |
 | Ortalama Google puanı | **4,29** |
-| Toplam Google yorumu | **1.029.954** |
-| 4,5 ve üzeri puanlı işletme | **607** (%42) |
-| En büyük sektör | Restoran (462 · %31,7) |
-| En yoğun il | Ankara (275) |
+| Toplam Google yorumu | **1.051.325** |
+| 4,5 ve üzeri puanlı işletme | **620** (%42) |
+| En büyük sektör | Restoran (478 · %32,2) |
+| En yoğun il | Ankara (289) |
 
 Veri setinde ayrıca yurt dışı (Kanada — Alberta ve Saskatchewan) **83** kayıt bulunur;
 özet tabloları yalnızca Türkiye kayıtlarını kapsar.
@@ -41,16 +41,16 @@ Veri setinde ayrıca yurt dışı (Kanada — Alberta ve Saskatchewan) **83** ka
 
 | Dosya | İçerik | Satır |
 |---|---|---|
-| `data/isletmeler.csv` | Tüm kayıtlar, işletme düzeyinde | 1.540 |
-| `data/isletmeler.json` | Aynı veri, JSON biçiminde | 1.540 |
-| `data/isletmeler.geojson` | Aynı veri, harita yazılımları için nokta katmanı | 1.538 |
-| `data/ozet-sektor.csv` | Sektör bazında dağılım, puan ve sahne | 25 |
+| `data/isletmeler.csv` | Tüm kayıtlar, işletme düzeyinde | 1.567 |
+| `data/isletmeler.json` | Aynı veri, JSON biçiminde | 1.567 |
+| `data/isletmeler.geojson` | Aynı veri, harita yazılımları için nokta katmanı | 1.565 |
+| `data/ozet-sektor.csv` | Sektör bazında dağılım, puan ve sahne | 26 |
 | `data/ozet-il.csv` | İl bazında dağılım | 55 |
-| `data/ozet-ilce.csv` | İlçe bazında dağılım | 199 |
-| `data/ozet-il-sektor.csv` | İl × sektör kesişimi | 332 |
+| `data/ozet-ilce.csv` | İlçe bazında dağılım | 180 |
+| `data/ozet-il-sektor.csv` | İl × sektör kesişimi | 335 |
 | `data/ozet-yil.csv` | Çekim yılına göre dağılım | 5 |
 | `data/ozet-puan-dagilimi.csv` | Google puanı aralıklarına göre dağılım | 6 |
-| `data/sektorler.csv` | Sektör kodu sözlüğü | 25 |
+| `data/sektorler.csv` | Sektör kodu sözlüğü | 26 |
 | `data/ozet.json` | Üst düzey rakamlar, makine okunabilir | — |
 
 Alanların tam tanımı: [VERI-SOZLUGU.md](VERI-SOZLUGU.md) ·
@@ -128,7 +128,7 @@ Kısaca:
   performansını yansıtır; veri seti hiçbir nedensellik iddiası taşımaz.
 - **Sektör ataması birincil kategoriye göredir.** Çok kategorili kayıtlarda ilk kategori
   `sektor_kod` olur; etiketlerin tamamı `sektor_etiketleri` alanında durur.
-- **Çekim yılı her kayıtta yoktur.** 2026.10 sürümünde 363 kayıtta doludur; yıl bazlı tablo
+- **Çekim yılı her kayıtta yoktur.** 2026.12 sürümünde 391 kayıtta doludur; yıl bazlı tablo
   bu alt kümeyi anlatır, arşivin tamamını değil.
 - **Örneklem seçkisiz değildir.** İşletmeler ticari süreç sonucu bu arşive girmiştir;
   coğrafi ve sektörel dağılım bu nedenle yanlıdır.
@@ -143,11 +143,11 @@ Bu veriyi kullanan her çalışmada kaynak belirtilmesi gerekir (CC BY 4.0).
 
 **Kısa biçim**
 
-> Kaynak: G360 Sanal Tur, Türkiye Sanal Tur Veri Seti, 2026.10 — https://g360.ai/veri/sanal-tur-raporu
+> Kaynak: G360 Sanal Tur, Türkiye Sanal Tur Veri Seti, 2026.12 — https://g360.ai/veri/sanal-tur-raporu
 
 **Akademik biçim**
 
-> G360 Sanal Tur. (2026). *Türkiye Sanal Tur Veri Seti* (Sürüm 2026.10) [Veri seti].
+> G360 Sanal Tur. (2026). *Türkiye Sanal Tur Veri Seti* (Sürüm 2026.12) [Veri seti].
 > https://github.com/g360ai/turkiye-sanal-tur-verisi
 
 Makine okunabilir alıntı bilgisi: [CITATION.cff](CITATION.cff)

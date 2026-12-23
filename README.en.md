@@ -1,12 +1,12 @@
 # Turkey Virtual Tour Dataset
 
-An open dataset covering **1,457 businesses in Türkiye** whose 360° virtual tours have been
+An open dataset covering **1,484 businesses in Türkiye** whose 360° virtual tours have been
 captured and published on Google Maps, with their sectoral and geographic distribution.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg)](LICENSE)
-![Records](https://img.shields.io/badge/records-1%2C457-green)
+![Records](https://img.shields.io/badge/records-1%2C484-green)
 ![Provinces](https://img.shields.io/badge/provinces-55-green)
-![Version](https://img.shields.io/badge/version-2026.10-lightgrey)
+![Version](https://img.shields.io/badge/version-2026.12-lightgrey)
 
 The data is compiled from the virtual tour archive produced by
 [G360 Sanal Tur](https://g360.ai) (G360 Virtual Tour) since 2018. It is the only known structured open source showing which sectors and cities
@@ -18,17 +18,17 @@ virtual tour adoption concentrates in across Türkiye.
 
 | | |
 |---|---|
-| Businesses (Türkiye) | **1,457** |
+| Businesses (Türkiye) | **1,484** |
 | Provinces | **55** |
-| Districts | **199** |
-| Sectors | **25** |
-| Total tour scenes | **11,618** |
-| Also live on Google Street View | **1,449** |
+| Districts | **180** |
+| Sectors | **26** |
+| Total tour scenes | **12,048** |
+| Also live on Google Street View | **1,476** |
 | Average Google rating | **4.29** |
-| Total Google reviews | **1,029,954** |
-| Rated 4.5 or above | **607** (42%) |
-| Largest sector | Restaurants (462 · 31.7%) |
-| Densest province | Ankara (275) |
+| Total Google reviews | **1,051,325** |
+| Rated 4.5 or above | **620** (42%) |
+| Largest sector | Restaurants (478 · 32.2%) |
+| Densest province | Ankara (289) |
 
 The dataset also contains **83** records from Canada (Alberta and Saskatchewan); summary
 tables cover Türkiye only.
@@ -37,7 +37,7 @@ tables cover Türkiye only.
 
 | File | Contents |
 |---|---|
-| `data/isletmeler.csv` | All records, business level (1,540 rows) |
+| `data/isletmeler.csv` | All records, business level (1,567 rows) |
 | `data/isletmeler.json` | Same data in JSON |
 | `data/isletmeler.geojson` | Same data as a point layer for GIS tools |
 | `data/ozet-sektor.csv` | Distribution, ratings and scenes by sector |
@@ -88,8 +88,8 @@ See [METODOLOJI.md](METODOLOJI.md) (Turkish). In short:
   business's general Google performance. The dataset makes no causal claim.
 - **Sector is assigned from the primary category.** For multi-category records the first
   category becomes `sektor_kod`; every tag is kept in `sektor_etiketleri`.
-- **Capture year is not known for every record.** It is populated for 363 records in
-  2026.10, so the year table describes that subset, not the whole archive.
+- **Capture year is not known for every record.** It is populated for 391 records in
+  2026.12, so the year table describes that subset, not the whole archive.
 - **The sample is not random.** Businesses entered this archive through a commercial
   process, so both geographic and sectoral distribution are biased.
 - **No personal or contact data is published.** Phone numbers, addresses, websites,
@@ -99,7 +99,7 @@ See [METODOLOJI.md](METODOLOJI.md) (Turkish). In short:
 
 Attribution is required for any use of this data (CC BY 4.0).
 
-> G360 Sanal Tur. (2026). *Turkey Virtual Tour Dataset* (Version 2026.10) [Data set].
+> G360 Sanal Tur. (2026). *Turkey Virtual Tour Dataset* (Version 2026.12) [Data set].
 > https://github.com/g360ai/turkiye-sanal-tur-verisi
 
 Machine-readable: [CITATION.cff](CITATION.cff)

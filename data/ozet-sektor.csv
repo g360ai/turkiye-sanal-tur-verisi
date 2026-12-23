@@ -1,26 +1,27 @@
 sektor_kod,sektor,isletme_sayisi,pay_yuzde,ort_google_puan,medyan_yorum,toplam_yorum,toplam_sahne
-restoran,Restoran,462,31.7,4.2,442.0,589244,3235
-kafe,Kafe,198,13.6,4.22,145.0,66937,1242
-mobilya,Mobilya Mağazası,183,12.6,4.16,22,8672,1392
-magaza,Mağaza,110,7.5,4.3,26.5,64325,791
-otel,Otel,92,6.3,4.44,340.5,61474,2442
-beyazesya,Beyaz Eşya,90,6.2,4.35,56.0,17232,463
-klinik,Klinik,49,3.4,4.72,56,4806,298
-otomotiv,Otomotiv,38,2.6,4.32,68.0,12023,220
+restoran,Restoran,478,32.2,4.21,445.0,608428,3390
+kafe,Kafe,196,13.2,4.22,139.0,55746,1150
+mobilya,Mobilya Mağazası,183,12.3,4.16,22,8672,1392
+magaza,Mağaza,110,7.4,4.29,25.5,63705,783
+otel,Otel,96,6.5,4.43,301.5,62769,2548
+beyazesya,Beyaz Eşya,90,6.1,4.35,56.0,17232,463
+klinik,Klinik,48,3.2,4.69,54.0,4744,298
+otomotiv,Otomotiv,40,2.7,4.34,69.0,12583,232
 pub,Pub ve Bar,34,2.3,4.14,152.0,10155,217
 guzellik,Güzellik Salonu,29,2.0,4.47,42,2018,142
 kuyumcu,Kuyumcu,28,1.9,4.64,15.0,1750,124
-egitim,Eğitim Kurumu,18,1.2,4.48,53.0,4344,232
-giyim,Giyim Mağazası,17,1.2,4.17,24,1806,74
-spor,Spor Salonu,15,1.0,4.71,86,2745,184
+egitim,Eğitim Kurumu,21,1.4,4.5,63,5144,381
+giyim,Giyim Mağazası,17,1.1,4.17,24,1806,74
+spor,Spor Salonu,16,1.1,4.73,80.0,2748,186
 optik,Optik,15,1.0,4.93,53,1183,47
 turistik,Turistik Yer,13,0.9,4.46,40,166652,200
 cicekci,Çiçekçi,12,0.8,4.4,18.5,451,33
 yapimarket,Yapı Market,12,0.8,4.75,24.5,323,43
-kirtasiye,Kırtasiye,11,0.8,4.17,123,2302,97
+kirtasiye,Kırtasiye,11,0.7,4.17,123,2302,97
 market,Market,8,0.5,4.56,14.0,3654,30
 petshop,Pet Shop,7,0.5,4.46,46,775,35
 eczane,Eczane,7,0.5,4.51,44,285,21
 aspava,Aspava,4,0.3,4.22,1675.0,6737,31
+firin,Fırın,3,0.2,4.3,3522,11293,103
+diger,Diğer,3,0.2,5.0,0,109,8
 telefon,Telefon Mağazası,3,0.2,4.03,19,61,20
-diger,Diğer,2,0.1,,0.0,0,5

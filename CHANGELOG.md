@@ -3,6 +3,33 @@
 Sürüm biçimi `YYYY.AA`. Puan ve yorum sayıları derleme anındaki değerlerdir;
 karşılaştırmalı analizde sürüm numarasını belirtin.
 
+## 2026.12 — 24 Aralık 2026
+
+**Kapsam büyüdü**
+
+- Kayıt sayısı 1.540 → **1.567** (Türkiye 1.457 → **1.484**, Kanada 83).
+- Toplam tur sahnesi 11.618 → **12.048**.
+- Toplam Google yorumu 1.029.954 → **1.051.325**; ortalama puan **4,29** (değişmedi).
+- Çekim yılı dolu kayıt 363 → **391**.
+- Yeni kayıtlar Ankara, İstanbul, Kocaeli ve Nevşehir'den. Kocaeli'de Gebze, Darıca ve
+  Çayırova, İstanbul'da Pendik ilk kez yer alıyor.
+
+**Düzeltmeler**
+
+- İlçe adları düzeltildi: 76 kayıtta yazım hatası giderildi, `Merkez` yerine asıl ilçe adı
+  yazıldı, semt adı bağlı olduğu ilçeye alındı. İlçe sayısı bu yüzden 199 → **180**.
+  Bu düzeltme sırasında kayıt silinmedi.
+- Bir kaydın ili Tekirdağ → Kırklareli olarak düzeltildi.
+- Yeni sektör kodu: `firin` (Fırın, 3 kayıt; önceden `kafe` altındaydı). Sektör 25 → **26**.
+- Üç kaydın sektörü düzeltildi (`klinik` → `spor`, `klinik` → `diger`, `magaza` → `egitim`).
+- Adı eksik olan bir kaydın adı ve `id` değeri düzeltildi: `corum_merkez` →
+  `corum-merkez-ozdoganlar-resital-dugun-salonu`. Eski tur adresi yenisine yönlenir.
+- METODOLOJI.md'deki eski "sahne sayısı yayınlanmamıştır" notu kaldırıldı; alan 2026.10'dan
+  beri yayındadır.
+
+Alan adları ve sırası değişmedi. Önceki kayıtların puan ve yorum sayıları, bir kayıt
+dışında 2026.10'daki değerlerdir.
+
 ## 2026.10 — 25 Ekim 2026
 
 **Kapsam büyüdü**

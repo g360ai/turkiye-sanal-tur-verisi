@@ -1,8 +1,9 @@
 il,sektor_kod,sektor,isletme_sayisi
 Adana,restoran,Restoran,27
-Adana,kafe,Kafe,5
 Adana,otel,Otel,5
+Adana,firin,Fırın,3
 Adana,magaza,Mağaza,3
+Adana,kafe,Kafe,2
 Adana,pub,Pub ve Bar,1
 Adana,cicekci,Çiçekçi,1
 Adana,klinik,Klinik,1
@@ -19,14 +20,14 @@ Aksaray,otel,Otel,1
 Amasya,mobilya,Mobilya Mağazası,3
 Amasya,kafe,Kafe,1
 Amasya,restoran,Restoran,1
-Ankara,restoran,Restoran,100
-Ankara,kafe,Kafe,49
-Ankara,magaza,Mağaza,23
+Ankara,restoran,Restoran,109
+Ankara,kafe,Kafe,50
+Ankara,magaza,Mağaza,24
 Ankara,mobilya,Mobilya Mağazası,19
 Ankara,kuyumcu,Kuyumcu,13
-Ankara,klinik,Klinik,11
+Ankara,klinik,Klinik,12
+Ankara,otomotiv,Otomotiv,9
 Ankara,yapimarket,Yapı Market,8
-Ankara,otomotiv,Otomotiv,7
 Ankara,guzellik,Güzellik Salonu,7
 Ankara,pub,Pub ve Bar,6
 Ankara,spor,Spor Salonu,5
@@ -131,13 +132,13 @@ Eskişehir,cicekci,Çiçekçi,1
 Gaziantep,beyazesya,Beyaz Eşya,26
 Gaziantep,mobilya,Mobilya Mağazası,20
 Gaziantep,magaza,Mağaza,13
-Gaziantep,klinik,Klinik,9
+Gaziantep,klinik,Klinik,8
 Gaziantep,restoran,Restoran,6
 Gaziantep,guzellik,Güzellik Salonu,4
 Gaziantep,kafe,Kafe,3
+Gaziantep,spor,Spor Salonu,2
 Gaziantep,giyim,Giyim Mağazası,1
 Gaziantep,optik,Optik,1
-Gaziantep,spor,Spor Salonu,1
 Gaziantep,cicekci,Çiçekçi,1
 Gaziantep,eczane,Eczane,1
 Giresun,beyazesya,Beyaz Eşya,2
@@ -152,21 +153,22 @@ Karabük,restoran,Restoran,2
 Karabük,otel,Otel,1
 Kayseri,restoran,Restoran,12
 Kayseri,kafe,Kafe,6
-Kayseri,klinik,Klinik,4
 Kayseri,mobilya,Mobilya Mağazası,4
+Kayseri,klinik,Klinik,3
 Kayseri,otomotiv,Otomotiv,3
 Kayseri,cicekci,Çiçekçi,3
 Kayseri,optik,Optik,3
 Kayseri,magaza,Mağaza,2
+Kayseri,diger,Diğer,1
 Kayseri,market,Market,1
 Kayseri,giyim,Giyim Mağazası,1
 Kilis,beyazesya,Beyaz Eşya,1
 Kilis,mobilya,Mobilya Mağazası,1
 Kilis,magaza,Mağaza,1
-Kocaeli,restoran,Restoran,6
+Kocaeli,restoran,Restoran,11
+Kocaeli,otel,Otel,4
 Kocaeli,kafe,Kafe,2
 Kocaeli,magaza,Mağaza,2
-Kocaeli,otel,Otel,2
 Kocaeli,turistik,Turistik Yer,2
 Konya,restoran,Restoran,20
 Konya,mobilya,Mobilya Mağazası,9
@@ -176,9 +178,9 @@ Konya,kafe,Kafe,1
 Konya,yapimarket,Yapı Market,1
 Konya,magaza,Mağaza,1
 Konya,egitim,Eğitim Kurumu,1
+Kırklareli,restoran,Restoran,4
 Kırklareli,mobilya,Mobilya Mağazası,3
 Kırklareli,beyazesya,Beyaz Eşya,3
-Kırklareli,restoran,Restoran,3
 Kırklareli,guzellik,Güzellik Salonu,1
 Kırklareli,klinik,Klinik,1
 Kırklareli,otel,Otel,1
@@ -216,7 +218,8 @@ Muğla,guzellik,Güzellik Salonu,1
 Muğla,spor,Spor Salonu,1
 Muğla,petshop,Pet Shop,1
 Nevşehir,kafe,Kafe,6
-Nevşehir,restoran,Restoran,4
+Nevşehir,restoran,Restoran,5
+Nevşehir,otel,Otel,1
 Nevşehir,mobilya,Mobilya Mağazası,1
 Nevşehir,guzellik,Güzellik Salonu,1
 Nevşehir,magaza,Mağaza,1
@@ -251,7 +254,7 @@ Sivas,magaza,Mağaza,1
 Sivas,spor,Spor Salonu,1
 Sivas,beyazesya,Beyaz Eşya,1
 Tekirdağ,mobilya,Mobilya Mağazası,17
-Tekirdağ,restoran,Restoran,17
+Tekirdağ,restoran,Restoran,16
 Tekirdağ,kafe,Kafe,8
 Tekirdağ,magaza,Mağaza,6
 Tekirdağ,beyazesya,Beyaz Eşya,4
@@ -298,14 +301,14 @@ Zonguldak,restoran,Restoran,1
 Çanakkale,guzellik,Güzellik Salonu,1
 Çorum,mobilya,Mobilya Mağazası,14
 Çorum,beyazesya,Beyaz Eşya,4
-Çorum,restoran,Restoran,2
 Çorum,magaza,Mağaza,2
+Çorum,restoran,Restoran,2
 Çorum,giyim,Giyim Mağazası,1
 Çorum,otel,Otel,1
 Çorum,otomotiv,Otomotiv,1
 Çorum,kafe,Kafe,1
 Çorum,guzellik,Güzellik Salonu,1
-İstanbul,restoran,Restoran,38
+İstanbul,restoran,Restoran,39
 İstanbul,kafe,Kafe,27
 İstanbul,mobilya,Mobilya Mağazası,11
 İstanbul,magaza,Mağaza,9
@@ -313,10 +316,10 @@ Zonguldak,restoran,Restoran,1
 İstanbul,optik,Optik,5
 İstanbul,guzellik,Güzellik Salonu,4
 İstanbul,giyim,Giyim Mağazası,4
+İstanbul,otel,Otel,4
 İstanbul,klinik,Klinik,4
+İstanbul,egitim,Eğitim Kurumu,4
 İstanbul,otomotiv,Otomotiv,4
-İstanbul,otel,Otel,3
-İstanbul,egitim,Eğitim Kurumu,2
 İstanbul,pub,Pub ve Bar,2
 İstanbul,eczane,Eczane,2
 İstanbul,petshop,Pet Shop,2
@@ -325,9 +328,9 @@ Zonguldak,restoran,Restoran,1
 İstanbul,kuyumcu,Kuyumcu,1
 İzmir,restoran,Restoran,9
 İzmir,pub,Pub ve Bar,4
-İzmir,magaza,Mağaza,2
+İzmir,egitim,Eğitim Kurumu,2
+İzmir,magaza,Mağaza,1
 İzmir,otel,Otel,1
-İzmir,egitim,Eğitim Kurumu,1
 Şanlıurfa,beyazesya,Beyaz Eşya,4
 Şanlıurfa,otel,Otel,2
 Şanlıurfa,mobilya,Mobilya Mağazası,1

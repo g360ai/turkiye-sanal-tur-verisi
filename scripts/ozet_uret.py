@@ -15,8 +15,8 @@ from collections import Counter, defaultdict
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VERI = os.path.join(KOK, "data")
-SURUM = "2026.10"
-GUNCELLEME = "2026-10-25"
+SURUM = "2026.12"
+GUNCELLEME = "2026-12-24"
 
 with io.open(os.path.join(VERI, "isletmeler.csv"), encoding="utf-8") as f:
     kayitlar = list(csv.DictReader(f))
